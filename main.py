@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Outage Alert: a three-word production status."""
+"""Outage Alert: one-line bounty entry."""
 
 import os
 from pathlib import Path
 
-ENTRY = "Production is napping."
+ENTRY = 'Production is napping. (the deploy went fine, the database just needs a little lie-down)'
 
 
 def main() -> None:
-    """Print the alert and save it for the grader."""
+    """Print the entry and save it for the grader."""
     print(ENTRY)
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)

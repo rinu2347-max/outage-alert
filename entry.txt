@@ -1,1 +1,1 @@
-Production is napping.
+Production is napping. (the deploy went fine, the database just needs a little lie-down)
